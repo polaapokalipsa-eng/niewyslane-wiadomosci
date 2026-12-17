@@ -17,8 +17,8 @@ for m in media:
     metrics="reach,saved,shares,views" 
     ins=get(f"{m['id']}/insights",metric=metrics)
     d={x["name"]:x["values"][0]["value"] for x in ins.get("data",[])} if "data" in ins else {}
-    if "error" in ins: d={"err":ins["error"][:80]}
+    if "error" in ins: d={}
     cap=(m.get("caption") or "").split("\n")[0][:40].replace("|","/")
-    L.append(f"| {m['timestamp'][:10]} | {m['media_type']} | {d.get('reach','-')} | {d.get('views','-')} | {m.get('like_count',0)} | {m.get('comments_count',0)} | {d.get('saved','-')} | {d.get('shares','-')} | {cap} |"+(f" {d['err']}" if 'err' in d else ""))
+    L.append(f"| {m['timestamp'][:10]} | {m['media_type']} | {d.get('reach','-')} | {d.get('views','-')} | {m.get('like_count',0)} | {m.get('comments_count',0)} | {d.get('saved','-')} | {d.get('shares','-')} | {cap} |")
 txt="\n".join(L); print(txt)
 open(f"raporty/{today}.md","w",encoding="utf-8").write(txt+"\n")

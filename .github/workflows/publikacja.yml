@@ -7,6 +7,9 @@ on:
       day:
         description: "Wymuś numer dnia (puste = następny zaplanowany)"
         required: false
+      test_only:
+        description: "1 = tylko test kontenera, bez publikacji"
+        required: false
 permissions:
   contents: write
 concurrency: publikacja
@@ -19,6 +22,7 @@ jobs:
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          TEST_ONLY: ${{ github.event.inputs.test_only }}
           FORCE_DAY: ${{ github.event.inputs.day }}
         run: python3 publikuj.py
       - name: Zapisz stan

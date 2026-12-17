@@ -76,6 +76,17 @@ def main():
     print(f"Dzień {item['day']} ({item['kind']}) data {item['date']}")
     if DRY:
         print("DRY RUN:", item["files"], url(item["files"][0])); return
+    if os.environ.get("TEST_ONLY") == "1":
+        f = item["files"][0]
+        if item["kind"] == "reel":
+            c = call("POST", f"{IG}/media", media_type="REELS", video_url=url(f), caption="test", share_to_feed="true")["id"]
+        else:
+            c = call("POST", f"{IG}/media", image_url=url(f), caption="test")["id"]
+        for _ in range(20):
+            s = call("GET", c, fields="status_code,status"); print(s)
+            if s.get("status_code") in ("FINISHED", "ERROR", "EXPIRED"): break
+            time.sleep(6)
+        return
     mid = post(item)
     done[str(item["day"])] = {"media_id": mid, "at": datetime.datetime.utcnow().isoformat() + "Z"}
     json.dump(done, open("published.json", "w"), indent=1)

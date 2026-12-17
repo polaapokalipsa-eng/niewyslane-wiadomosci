@@ -1,0 +1,29 @@
+name: Publikacja na Instagramie
+on:
+  schedule:
+    - cron: "30 18 * * *"   # 19:30 czasu polskiego zimą (CET)
+  workflow_dispatch:
+    inputs:
+      day:
+        description: "Wymuś numer dnia (puste = następny zaplanowany)"
+        required: false
+permissions:
+  contents: write
+concurrency: publikacja
+jobs:
+  publikuj:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publikuj
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          FORCE_DAY: ${{ github.event.inputs.day }}
+        run: python3 publikuj.py
+      - name: Zapisz stan
+        run: |
+          git config user.name "publikator"
+          git config user.email "publikator@users.noreply.github.com"
+          git add published.json || true
+          git diff --cached --quiet || (git commit -m "Zapis publikacji" && git push)

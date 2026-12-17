@@ -21,4 +21,5 @@ for m in media:
     cap=(m.get("caption") or "").split("\n")[0][:40].replace("|","/")
     L.append(f"| {m['timestamp'][:10]} | {m['media_type']} | {d.get('reach','-')} | {d.get('views','-')} | {m.get('like_count',0)} | {m.get('comments_count',0)} | {d.get('saved','-')} | {d.get('shares','-')} | {cap} |")
 txt="\n".join(L); print(txt)
+os.makedirs("raporty",exist_ok=True)
 open(f"raporty/{today}.md","w",encoding="utf-8").write(txt+"\n")

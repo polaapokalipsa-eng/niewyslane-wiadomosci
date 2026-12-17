@@ -148,9 +148,9 @@ Szczere wygrywa z pięknym.
 
 **Opis (caption):**
 
-Dorosłość nie przyszła z instrukcją. Każdy z nas uczy się jej po cichu.
+Przeczytaj powoli. Która z tych rzeczy uderzyła Cię najmocniej?
 
-Która z tych rzeczy trafiła w Ciebie najmocniej?
+Napisz numer slajdu w komentarzu. Zapisz, jeśli kiedyś będziesz tego potrzebować.
 
 #niewysłanewiadomości #wiadomości #tęsknota #emocje #uczucia #cytaty #myśli #dorosłość #miłość #rozstanie
 
@@ -315,9 +315,9 @@ Wyślij to komuś, kto właśnie dostał „hej” po długiej przerwie. ✉️
 
 **Opis (caption):**
 
-Dwa tygodnie, wiele wiadomości. Dziękuję, że je piszesz i czytasz.
+Jeśli ten post trafił w Ciebie, to znasz to uczucie lepiej, niż chciałbyś/chciałabyś.
 
-Jeśli to konto jest dla Ciebie ważne, obserwuj i zapisz ten post. Wyślij komuś, kto zrozumie. ✉️
+Zapisz go na kolejną bezsenną noc. Napisz „wieczór” w komentarzu, jeśli to o Tobie. Wyślij komuś, kto też nie śpi. ✉️
 
 #niewysłanewiadomości #wiadomości #tęsknota #emocje #uczucia #cytaty #myśli #dorosłość #miłość #rozstanie
 
@@ -376,7 +376,7 @@ Co zostawiasz za sobą w tym roku? Napisz jedno słowo.
 
 **Opis (caption):**
 
-Pierwszy dzień roku. Napisałem do siebie sprzed roku kilka zdań, które chciałbym usłyszeć.
+Pierwszy dzień roku. Te zdania powinien Ci ktoś powiedzieć dawno temu. Więc mówię je teraz.
 
 Zapisz je. Wyślij komuś, kto wchodzi w ten rok z ciężkim sercem. ✉️
 
@@ -410,9 +410,9 @@ Masz taki numer, który nadal znasz na pamięć?
 
 **Opis (caption):**
 
-Takie zdania są rzadkie. A ich brak boli bardziej, niż się przyznajemy.
+Wszyscy czekamy na jakieś zdanie. Od kogoś. Od lat.
 
-Którego potrzebujesz najbardziej?
+Napisz numer tego, które Ty chcesz usłyszeć. Wyślij to osobie, która mogłaby je powiedzieć. ✉️
 
 #niewysłanewiadomości #wiadomości #tęsknota #emocje #uczucia #cytaty #myśli #dorosłość #miłość #rozstanie
 
@@ -454,9 +454,9 @@ Wyślij to komuś, kto wie, o kim mowa. ✉️
 
 **Opis (caption):**
 
-Niedzielny wieczór ma w sobie coś, co przypomina o wszystkim naraz.
+Każdy zna ten ułamek sekundy.
 
-Jeśli to czytasz, nie jesteś sam/a. Napisz „jestem” w komentarzu.
+Napisz „ja” w komentarzu, jeśli kiedykolwiek Ci się to zdarzyło. Wyślij komuś, kto też czeka. ✉️
 
 #niewysłanewiadomości #wiadomości #tęsknota #emocje #uczucia #cytaty #myśli #dorosłość #miłość #rozstanie
 
@@ -471,9 +471,9 @@ Jeśli to czytasz, nie jesteś sam/a. Napisz „jestem” w komentarzu.
 
 **Opis (caption):**
 
-Nie ma jednego sposobu. Są małe kroki.
+Czekanie to nie miłość. To nawyk, który wygląda jak nadzieja.
 
-Zapisz, żeby wrócić, gdy będzie trudno. Wyślij komuś, kto czeka na wiadomość. ✉️
+Zapisz, żeby wrócić, gdy będzie trudno. Wyślij komuś, kto właśnie sprawdza telefon. ✉️
 
 #niewysłanewiadomości #wiadomości #tęsknota #emocje #uczucia #cytaty #myśli #dorosłość #miłość #rozstanie
 
@@ -594,9 +594,9 @@ Wyślij to rodzicowi. Albo sobie, żebyś zadzwoniła/zadzwonił. ✉️
 
 **Opis (caption):**
 
-To konto jest dla wiadomości, których nie ma gdzie wysłać. Dziękuję, że je tu zostawiacie.
+Czasem tęsknimy za tym, kim byliśmy przy kimś. Nie za nim.
 
-Jeśli chcesz podzielić się swoją, napisz do mnie.
+Czy to o Tobie? Napisz „tak”. Zapisz, jeśli ten post jest o Tobie. Wyślij komuś, kto zrozumie. ✉️
 
 #niewysłanewiadomości #wiadomości #tęsknota #emocje #uczucia #cytaty #myśli #dorosłość #miłość #rozstanie
 
@@ -613,7 +613,7 @@ Jeśli chcesz podzielić się swoją, napisz do mnie.
 
 Przedmioty mają dłuższą pamięć niż ludzie.
 
-Co zostało po kimś u Ciebie?
+Co zostało po kimś u Ciebie? Napisz w komentarzu. Wyślij komuś, kto zna to uczucie. ✉️
 
 #niewysłanewiadomości #wiadomości #tęsknota #emocje #uczucia #cytaty #myśli #dorosłość #miłość #rozstanie
 
@@ -628,9 +628,11 @@ Co zostało po kimś u Ciebie?
 
 **Opis (caption):**
 
-Mam w głowie dźwięk do tych wiadomości. Zastanawiam się, czy chcielibyście go usłyszeć.
+Dziękuję za ten miesiąc.
 
-Napisz w komentarzu „tak”, jeśli tak.
+Napisz w komentarzu jedno słowo, które opisuje wiadomość, której nigdy nie wysłałeś/aś. Przypnę te, które zostaną ze mną najdłużej.
+
+A jeśli chcesz usłyszeć, jak brzmiałaby do nich muzyka, napisz „tak”. 🎧
 
 #niewysłanewiadomości #wiadomości #tęsknota #emocje #uczucia #cytaty #myśli #dorosłość #miłość #rozstanie
 

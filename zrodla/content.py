@@ -344,3 +344,55 @@ for _d in DAYS:
         _d["reel"]=dict(length=r["length"],hook=r["hook"],onscreen=r["onscreen"],voice="brak",music="własny ambient")
         _d["caption"]=r["caption"]
         _d["slides"]=["\n".join(r["onscreen"][:3])]
+
+# ---- v4: ostrzejsze teksty (psychologia udostępnień/zapisów) ----
+_V4 = {
+ 6: dict(slides=[
+   "O dorosłości nikt Ci nie powiedział *tych rzeczy*",
+   "Przyjaźnie rzadko kończą się kłótnią.\n*Kończą się tym, że ktoś przestaje pisać pierwszy.*",
+   "Najbardziej boli nie ten, kto Cię zranił.\n*Tylko ten, kto widział i nic nie zrobił.*",
+   "Rodzice nie są już silni.\n*Po prostu udają przy Tobie.*",
+   "Można kogoś kochać\n*i nigdy do niego nie wrócić.*\nOba są prawdą.",
+   "Nikt Ci nie powie, że to już koniec.\n*Któregoś dnia po prostu nie masz do kogo napisać.*\n\nWyślij to komuś, kto zrozumie. ✉️"],
+   caption="Przeczytaj powoli. Która z tych rzeczy uderzyła Cię najmocniej?\n\nNapisz numer slajdu w komentarzu. Zapisz, jeśli kiedyś będziesz tego potrzebować."),
+ 14: dict(caption="Jeśli ten post trafił w Ciebie, to znasz to uczucie lepiej, niż chciałbyś/chciałabyś.\n\nZapisz go na kolejną bezsenną noc. Napisz „wieczór” w komentarzu, jeśli to o Tobie. Wyślij komuś, kto też nie śpi. ✉️"),
+ 16: dict(slides=[
+   "Zdania, które ktoś powinien Ci powiedzieć *rok temu*",
+   "Nie wszystko było Twoją winą.",
+   "Ci, którzy odeszli, nie zabrali *Twojej wartości.*",
+   "Odpoczynek też jest postępem.",
+   "Nie musisz być tym, kim byłeś/aś w zeszłym roku.\n*Wolno Ci się zmienić.*",
+   "Dobrze, że jeszcze tu jesteś.\n\nWyślij to komuś, kto wchodzi w ten rok z ciężkim sercem. ✉️"],
+   caption="Pierwszy dzień roku. Te zdania powinien Ci ktoś powiedzieć dawno temu. Więc mówię je teraz.\n\nZapisz je. Wyślij komuś, kto wchodzi w ten rok z ciężkim sercem. ✉️"),
+ 19: dict(slides=[
+   "Zdania, które chcesz usłyszeć od *jednej konkretnej osoby*",
+   "„Miałeś/aś rację. Przepraszam.”",
+   "„Tęskniłem/am. Po prostu bałem/am się napisać.”",
+   "„Nie byłeś/aś problemem.\n*Problemem był mój strach.*”",
+   "„Jestem. *Jeśli jeszcze chcesz.*”",
+   "Które chcesz usłyszeć? I od kogo?\n\nWyślij to osobie, od której czekasz na któreś z nich. ✉️"],
+   caption="Wszyscy czekamy na jakieś zdanie. Od kogoś. Od lat.\n\nNapisz numer tego, które Ty chcesz usłyszeć. Wyślij to osobie, która mogłaby je powiedzieć. ✉️"),
+ 21: dict(slides=["Ekran telefonu się rozświetla.\nSerce robi skok.\n*To tylko reklama.*"],
+   caption="Każdy zna ten ułamek sekundy.\n\nNapisz „ja” w komentarzu, jeśli kiedykolwiek Ci się to zdarzyło. Wyślij komuś, kto też czeka. ✉️"),
+ 22: dict(slides=[
+   "Jak przestać czekać na wiadomość od kogoś, *kto nie napisze*",
+   "1. Przestań sprawdzać, kiedy był aktywny.\n*To nie jest informacja. To nałóg.*",
+   "2. Przestań układać za niego wytłumaczenia.\n*Nikt nie myśli o Tobie tyle, ile Ty o nim.*",
+   "3. Cisza to też odpowiedź.\n*Najuczciwsza, jaką dostaniesz.*",
+   "4. Nie czekasz na człowieka.\n*Czekasz na wersję, w której Cię wybrał.*",
+   "5. Odpisz sobie. Dziś. Jednym zdaniem.\n\nZapisz to na dzień, kiedy znów będziesz sprawdzać telefon. ✉️"],
+   caption="Czekanie to nie miłość. To nawyk, który wygląda jak nadzieja.\n\nZapisz, żeby wrócić, gdy będzie trudno. Wyślij komuś, kto właśnie sprawdza telefon. ✉️"),
+ 28: dict(caption="Czasem tęsknimy za tym, kim byliśmy przy kimś. Nie za nim.\n\nCzy to o Tobie? Napisz „tak”. Zapisz, jeśli ten post jest o Tobie. Wyślij komuś, kto zrozumie. ✉️"),
+ 29: dict(slides=[
+   "Rzeczy, które zostały *po kimś*",
+   "Kontakt w telefonie, którego nie usuniesz.\n*Bo usunięcie byłoby ostateczne.*",
+   "Playlista, której nie da się włączyć w samochodzie.",
+   "Zdjęcie, które przewijasz szybko,\n*żeby się nie zatrzymać.*",
+   "Czyjaś bluza, która już nie pachnie.\n*A Ty i tak jej nie oddajesz.*",
+   "Co zostało po kimś u Ciebie?\nNapisz w komentarzu.\n\nWyślij to komuś, kto zrozumie. ✉️"],
+   caption="Przedmioty mają dłuższą pamięć niż ludzie.\n\nCo zostało po kimś u Ciebie? Napisz w komentarzu. Wyślij komuś, kto zna to uczucie. ✉️"),
+ 30: dict(caption="Dziękuję za ten miesiąc.\n\nNapisz w komentarzu jedno słowo, które opisuje wiadomość, której nigdy nie wysłałeś/aś. Przypnę te, które zostaną ze mną najdłużej.\n\nA jeśli chcesz usłyszeć, jak brzmiałaby do nich muzyka, napisz „tak”. 🎧"),
+}
+for _d in DAYS:
+    if _d["day"] in _V4:
+        for _k,_v in _V4[_d["day"]].items(): _d[_k]=_v

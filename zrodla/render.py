@@ -50,26 +50,45 @@ def width(rs, size):
     fr, fi = font(REG, size), font(ITA, size)
     return sum((fi if it else fr).getlength(t) for t, it in rs)
 
+def wrap(rs, size, box_w):
+    toks=[]
+    for t,it in rs:
+        for i,w in enumerate(t.split(" ")):
+            if w=="" and i>0: continue
+            toks.append((w,it))
+    lines=[[]]
+    for w,it in toks:
+        cand=lines[-1]+[(("" if not lines[-1] else " ")+w,it)]
+        if lines[-1] and width(cand,size)>box_w:
+            lines.append([(w,it)])
+        else:
+            lines[-1]=cand
+    return lines
+
+def layout(text,size,box_w):
+    out=[]
+    for l in text.split("\n"):
+        if not l.strip(): out.append(None)
+        else: out.extend(wrap(runs(l),size,box_w))
+    return out
+
 def draw_text(img, text, size_max=76, box_w=900, top=150, bottom=H - 170):
     d = ImageDraw.Draw(img)
-    lines = text.split("\n")
     size = size_max
-    while size > 34:
+    while size > 40:
         lh = int(size * 1.32)
-        total = sum(lh if l.strip() else int(lh * 0.55) for l in lines)
-        wmax = max((width(runs(l), size) for l in lines if l.strip()), default=0)
-        if wmax <= box_w and total <= (bottom - top):
-            break
+        vl = layout(text,size,box_w)
+        total = sum(lh if l else int(lh * 0.55) for l in vl)
+        if total <= (bottom - top): break
         size -= 2
     fr, fi = font(REG, size), font(ITA, size)
     lh = int(size * 1.32)
-    total = sum(lh if l.strip() else int(lh * 0.55) for l in lines)
+    vl = layout(text,size,box_w)
+    total = sum(lh if l else int(lh * 0.55) for l in vl)
     y = top + ((bottom - top) - total) // 2
-    for l in lines:
-        if not l.strip():
-            y += int(lh * 0.55)
-            continue
-        rs = runs(l)
+    for rs in vl:
+        if not rs:
+            y += int(lh * 0.55); continue
         x = (W - width(rs, size)) / 2
         for t, it in rs:
             f = fi if it else fr

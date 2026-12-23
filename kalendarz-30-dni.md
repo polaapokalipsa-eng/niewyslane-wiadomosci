@@ -9,29 +9,29 @@ Zasada: żadnych wymyślonych „wiadomości od obserwujących”.
 | 1 | 2026-12-17 | Post (jedna grafika) | Otwarcie serii |
 | 2 | 2026-12-18 | Karuzela | 5 zdań ze szkiców |
 | 3 | 2026-12-19 | Reel | Reel: Dwie osoby, 438 dni ciszy |
-| 4 | 2026-12-19 | Post (jedna grafika) | Rozstanie po cichu |
-| 5 | 2026-12-20 | Post (jedna grafika) | Zaproszenie do udziału |
+| 4 | 2026-12-19 | Post (jedna grafika) | Wiadomość, która wisi |
+| 5 | 2026-12-20 | Post (jedna grafika) | „Dojechałaś/eś?” |
 | 6 | 2026-12-21 | Karuzela | Czego nikt nie mówi o dorosłości |
 | 7 | 2026-12-22 | Reel | Reel: Przed świętami zrób jedno |
 | 9 | 2026-12-23 | Karuzela | Znaki, że nadal tęsknisz |
 | 8 | 2026-12-24 | Post (jedna grafika) | Wigilia — puste miejsce |
 | 10 | 2026-12-25 | Reel | Reel: Pełny stół, puste krzesło |
-| 11 | 2026-12-26 | Post (jedna grafika) | Prośba o przeprosiny |
+| 11 | 2026-12-26 | Post (jedna grafika) | „Jadłaś/eś coś?” |
 | 12 | 2026-12-27 | Karuzela | Listy bez adresu #1 |
 | 13 | 2026-12-28 | Reel | Reel: Zanim odpiszesz komuś, kto wraca po ciszy |
 | 14 | 2026-12-29 | Post (jedna grafika) | Podsumowanie i zaproszenie |
 | 17 | 2026-12-30 | Reel | Reel: Sylwester i ta jedna osoba |
 | 15 | 2026-12-31 | Post (jedna grafika) | Sylwester |
 | 16 | 2027-01-01 | Karuzela | Do mnie sprzed roku |
-| 18 | 2027-01-02 | Post (jedna grafika) | Numer telefonu |
+| 18 | 2027-01-02 | Post (jedna grafika) | Usunięty kontakt |
 | 19 | 2027-01-03 | Karuzela | Zdania, które chcielibyśmy usłyszeć |
 | 20 | 2027-01-04 | Reel | Reel: Nowy rok nie kasuje ludzi z głowy |
 | 21 | 2027-01-05 | Post (jedna grafika) | Niedziela |
 | 22 | 2027-01-06 | Karuzela | Jak przestać czekać na odpowiedź |
-| 23 | 2027-01-07 | Post (jedna grafika) | Dokończ zdanie |
+| 23 | 2027-01-07 | Post (jedna grafika) | Trzy słowa do jednej osoby |
 | 24 | 2027-01-08 | Reel | Reel: Znak, że to już nie przyjaźń |
-| 25 | 2027-01-09 | Post (jedna grafika) | Rozmowy, które były |
-| 26 | 2027-01-10 | Karuzela | Wiadomości, które warto wysłać |
+| 25 | 2027-01-09 | Post (jedna grafika) | Radio w samochodzie |
+| 26 | 2027-01-10 | Karuzela | Gotowe wiadomości do wysłania |
 | 27 | 2027-01-11 | Reel | Reel: Kiedy ostatnio zadzwoniłaś/eś do rodziców? |
 | 28 | 2027-01-12 | Post (jedna grafika) | Prawdziwie, nie pięknie |
 | 29 | 2027-01-13 | Karuzela | Rzeczy, które zostały |
@@ -106,15 +106,15 @@ Jeśli to Ty czekasz, zapisz i napisz dziś.
 
 ---
 
-## Dzień 4 (2026-12-19, 19:30) — Post (jedna grafika): Rozstanie po cichu
+## Dzień 4 (2026-12-19, 19:30) — Post (jedna grafika): Wiadomość, która wisi
 
 **Grafiki:** `grafiki/dzien-04-post.png`
 
 **Opis (caption):**
 
-Cisza jest najtrudniejszą odpowiedzią, bo nie daje niczego do przepracowania.
+Nie było kłótni. Była wiadomość, na którą nikt nie odpisał.
 
-Jeśli to Ty zostałeś/aś w tej ciszy, nie jesteś sam/a.
+Jeśli wiesz, o czyją rozmowę chodzi, napisz w komentarzu „wiem”. Wyślij to komuś, kto też tam zagląda. ✉️
 
 #niewysłanewiadomości #wiadomości #tęsknota #emocje #uczucia #cytaty #myśli #dorosłość #miłość #rozstanie
 
@@ -123,17 +123,16 @@ Jeśli to Ty zostałeś/aś w tej ciszy, nie jesteś sam/a.
 
 ---
 
-## Dzień 5 (2026-12-20, 19:30) — Post (jedna grafika): Zaproszenie do udziału
+## Dzień 5 (2026-12-20, 19:30) — Post (jedna grafika): „Dojechałaś/eś?”
 
 **Grafiki:** `grafiki/dzien-05-post.png`
 
 **Opis (caption):**
 
-Zbieram Wasze niewysłane wiadomości. Bez imion, bez nazwisk, bez oceniania.
+Niektórzy nie mówią „kocham”. Pytają, czy dojechałaś/eś.
 
-Napisz w DM albo w odpowiedzi na Stories. Wybrane trafią na profil.
-
-Szczere wygrywa z pięknym.
+Wyślij to tej osobie. Niech wie, że to zauważasz. ✉️
+W komentarzu napisz tylko jej pierwszą literę imienia.
 
 #niewysłanewiadomości #wiadomości #tęsknota #emocje #uczucia #cytaty #myśli #dorosłość #miłość #rozstanie
 
@@ -193,9 +192,9 @@ Zapisz, żebyś nie zapomniała/zapomniał.
 
 **Opis (caption):**
 
-Tęsknić można po cichu i bez powrotu. To nie znaczy, że robisz coś źle.
+Tęsknić można po cichu i bez powrotu. To nie jest słabość.
 
-Który punkt jest Twój? Napisz numer.
+Ile punktów masz z 4? Napisz samą liczbę. Wyślij to przyjaciółce/przyjacielowi, która/który zna tę historię. ✉️
 
 #niewysłanewiadomości #wiadomości #tęsknota #emocje #uczucia #cytaty #myśli #dorosłość #miłość #rozstanie
 
@@ -248,15 +247,16 @@ Wyślij to osobie, której dziś brakuje. Albo tej, która jest sama. ✉️
 
 ---
 
-## Dzień 11 (2026-12-26, 19:30) — Post (jedna grafika): Prośba o przeprosiny
+## Dzień 11 (2026-12-26, 19:30) — Post (jedna grafika): „Jadłaś/eś coś?”
 
 **Grafiki:** `grafiki/dzien-11-post.png`
 
 **Opis (caption):**
 
-Czasem wystarczy jedno zdanie, żeby zamknąć rozdział. Czekamy na nie latami.
+Rodzice rzadko mówią „tęsknię”. Pytają, czy jadłaś/eś, czy masz ciepłą kurtkę, kiedy przyjedziesz.
 
-Co chciałbyś/chciałabyś usłyszeć?
+Wyślij to mamie albo tacie. Bez słowa. ✉️
+A w komentarzu napisz, jak Twoja mama mówi „kocham” — wystarczą dwa słowa.
 
 #niewysłanewiadomości #wiadomości #tęsknota #emocje #uczucia #cytaty #myśli #dorosłość #miłość #rozstanie
 
@@ -387,15 +387,15 @@ Zapisz je. Wyślij komuś, kto wchodzi w ten rok z ciężkim sercem. ✉️
 
 ---
 
-## Dzień 18 (2027-01-02, 19:30) — Post (jedna grafika): Numer telefonu
+## Dzień 18 (2027-01-02, 19:30) — Post (jedna grafika): Usunięty kontakt
 
 **Grafiki:** `grafiki/dzien-18-post.png`
 
 **Opis (caption):**
 
-Pamięć jest sprytniejsza niż serce. Ona nie zapomina, nawet kiedy my chcemy.
+Kontakt można usunąć jednym ruchem. Pamięć nie ma takiego przycisku.
 
-Masz taki numer, który nadal znasz na pamięć?
+Jeśli masz taki numer, wstaw w komentarzu „📞”. Wyślij to komuś, kto zna Twoją historię. ✉️
 
 #niewysłanewiadomości #wiadomości #tęsknota #emocje #uczucia #cytaty #myśli #dorosłość #miłość #rozstanie
 
@@ -482,15 +482,15 @@ Zapisz, żeby wrócić, gdy będzie trudno. Wyślij komuś, kto właśnie sprawd
 
 ---
 
-## Dzień 23 (2027-01-07, 19:30) — Post (jedna grafika): Dokończ zdanie
+## Dzień 23 (2027-01-07, 19:30) — Post (jedna grafika): Trzy słowa do jednej osoby
 
 **Grafiki:** `grafiki/dzien-23-post.png`
 
 **Opis (caption):**
 
-Dokończ zdanie. Bez adresata, bez oceniania. Przeczytam wszystkie.
+Bez imion. Trzy słowa w komentarzu wystarczą.
 
-Pierwsze trzy odpowiedzi przypnę.
+A jeśli masz odwagę, wyślij to tej osobie. Może dokończy za Ciebie. ✉️
 
 #niewysłanewiadomości #wiadomości #tęsknota #emocje #uczucia #cytaty #myśli #dorosłość #miłość #rozstanie
 
@@ -527,15 +527,15 @@ Zgadzasz się? Napisz w komentarzu. Albo wyślij to komuś, kto daje więcej, ni
 
 ---
 
-## Dzień 25 (2027-01-09, 19:30) — Post (jedna grafika): Rozmowy, które były
+## Dzień 25 (2027-01-09, 19:30) — Post (jedna grafika): Radio w samochodzie
 
 **Grafiki:** `grafiki/dzien-25-post.png`
 
 **Opis (caption):**
 
-Niektóre relacje nie przetrwały, ale to, czego nas nauczyły, zostało.
+Czasem między dwiema osobami jest jedno zdanie i godzina ciszy.
 
-Za co jesteś wdzięczny/a komuś, kogo już nie ma w Twoim życiu?
+Znasz to? Napisz „radio” w komentarzu. Wyślij to osobie, z którą macie tę rozmowę do odbycia. ✉️
 
 #niewysłanewiadomości #wiadomości #tęsknota #emocje #uczucia #cytaty #myśli #dorosłość #miłość #rozstanie
 
@@ -544,15 +544,15 @@ Za co jesteś wdzięczny/a komuś, kogo już nie ma w Twoim życiu?
 
 ---
 
-## Dzień 26 (2027-01-10, 19:30) — Karuzela: Wiadomości, które warto wysłać
+## Dzień 26 (2027-01-10, 19:30) — Karuzela: Gotowe wiadomości do wysłania
 
 **Grafiki:** `grafiki/dzien-26-carousel-1.png`, `grafiki/dzien-26-carousel-2.png`, `grafiki/dzien-26-carousel-3.png`, `grafiki/dzien-26-carousel-4.png`, `grafiki/dzien-26-carousel-5.png`, `grafiki/dzien-26-carousel-6.png`
 
 **Opis (caption):**
 
-Niektóre wiadomości wysyła się tylko raz. Bo drugiej szansy nie ma.
+Gotowe zdania. Wystarczy skopiować i wysłać.
 
-Którą wyślesz dziś?
+Zapisz, żeby nie zapomnieć. Napisz w komentarzu numer tej, którą wyślesz dziś. ✉️
 
 #niewysłanewiadomości #wiadomości #tęsknota #emocje #uczucia #cytaty #myśli #dorosłość #miłość #rozstanie
 

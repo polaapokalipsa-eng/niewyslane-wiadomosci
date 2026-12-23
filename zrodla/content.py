@@ -396,3 +396,46 @@ _V4 = {
 for _d in DAYS:
     if _d["day"] in _V4:
         for _k,_v in _V4[_d["day"]].items(): _d[_k]=_v
+
+# ---- v5 (24.12): po raporcie z 17.12 — Reel ze sceną + „wyślij tej osobie” jako jedyny miał udostępnienia.
+# Posty/karuzele: druga osoba, konkretna scena, konkretna osoba z życia czytelnika, komentarz = 1 słowo/numer.
+# Reelsy, dni opublikowane (1–3) i dni świąteczne (8, 15, 16) bez zmian. Daty bez zmian.
+_V5 = {
+ 4: dict(title="Wiadomość, która wisi",
+   slides=["Twoja ostatnia wiadomość\ndo tej osoby\nwisi od miesięcy.\n\n*Wyświetlona.*\n\nA Ty nadal czasem\ntam zaglądasz."],
+   caption="Nie było kłótni. Była wiadomość, na którą nikt nie odpisał.\n\nJeśli wiesz, o czyją rozmowę chodzi, napisz w komentarzu „wiem”. Wyślij to komuś, kto też tam zagląda. ✉️"),
+ 5: dict(title="„Dojechałaś/eś?”",
+   slides=["Jest ktoś, kto zawsze pyta:\n*„dojechałaś/eś?”*\n\nNawet gdy wracasz\nz drugiego końca miasta.\n\nTo jego sposób\nna *„kocham”.*"],
+   caption="Niektórzy nie mówią „kocham”. Pytają, czy dojechałaś/eś.\n\nWyślij to tej osobie. Niech wie, że to zauważasz. ✉️\nW komentarzu napisz tylko jej pierwszą literę imienia."),
+ 9: dict(slides=[
+   "Nadal za kimś tęsknisz,\njeśli robisz\n*choć jedno z tego*",
+   "Mijasz w sklepie coś,\nco ta osoba lubiła.\n\n*I przystajesz.*",
+   "Piszesz długą wiadomość.\n\n*I kasujesz ją po kawałku.*",
+   "Wchodzisz na jej profil.\n\n*Tylko „zobaczyć, czy się trzyma”.*",
+   "Dzieje się coś dobrego\ni pierwsza myśl brzmi:\n\n*muszę jej powiedzieć…*\n\nA potem sobie przypominasz.",
+   "Ile punktów masz?\nNapisz liczbę w komentarzu.\n\nWyślij to osobie, która wie,\n*o kim teraz myślisz.* ✉️"],
+   caption="Tęsknić można po cichu i bez powrotu. To nie jest słabość.\n\nIle punktów masz z 4? Napisz samą liczbę. Wyślij to przyjaciółce/przyjacielowi, która/który zna tę historię. ✉️"),
+ 11: dict(title="„Jadłaś/eś coś?”",
+   slides=["Mama dzwoni i pyta:\n*„jadłaś/eś coś?”*\n\nOdpowiadasz „tak”\ni szybko kończysz.\n\nA to było jej\n*„tęsknię za Tobą”.*"],
+   caption="Rodzice rzadko mówią „tęsknię”. Pytają, czy jadłaś/eś, czy masz ciepłą kurtkę, kiedy przyjedziesz.\n\nWyślij to mamie albo tacie. Bez słowa. ✉️\nA w komentarzu napisz, jak Twoja mama mówi „kocham” — wystarczą dwa słowa."),
+ 18: dict(title="Usunięty kontakt",
+   slides=["Usunąłeś/aś ten kontakt.\n\nAle gdyby ten numer\nzadzwonił dziś w nocy,\n\n*wiesz, kto by to był.*"],
+   caption="Kontakt można usunąć jednym ruchem. Pamięć nie ma takiego przycisku.\n\nJeśli masz taki numer, wstaw w komentarzu „📞”. Wyślij to komuś, kto zna Twoją historię. ✉️"),
+ 23: dict(title="Trzy słowa do jednej osoby",
+   slides=["Pomyśl o jednej osobie.\n\nDokończ:\n*„Do dziś Ci nie powiedziałem/am, że…”*\n\nWystarczą trzy słowa."],
+   caption="Bez imion. Trzy słowa w komentarzu wystarczą.\n\nA jeśli masz odwagę, wyślij to tej osobie. Może dokończy za Ciebie. ✉️"),
+ 25: dict(title="Radio w samochodzie",
+   slides=["Siedzicie obok siebie\nw samochodzie\ni oboje udajecie,\nże słuchacie radia.\n\n*Najdłuższa rozmowa\nto ta, której nie zaczęliście.*"],
+   caption="Czasem między dwiema osobami jest jedno zdanie i godzina ciszy.\n\nZnasz to? Napisz „radio” w komentarzu. Wyślij to osobie, z którą macie tę rozmowę do odbycia. ✉️"),
+ 26: dict(title="Gotowe wiadomości do wysłania",
+   slides=["Wiadomości do wysłania,\n*zanim będzie za późno*\n(gotowe do skopiowania)",
+   "1. Do kogoś, kto w Ciebie uwierzył,\nzanim Ty uwierzyłeś/aś:\n\n*„Pamiętam, co mi wtedy powiedziałeś/aś.”*",
+   "2. Do przyjaciela,\nz którym urwało się bez powodu:\n\n*„Głupio wyszło. Kawa?”*",
+   "3. Do babci albo dziadka:\n\n*„Podyktujesz mi ten przepis?\nChcę go mieć.”*",
+   "4. Do kogoś, kogo dawno\npowinieneś/powinnaś przeprosić:\n\n*„Miałeś/aś rację. Przepraszam.”*",
+   "Wyślij dziś jedną.\nNapisz w komentarzu jej numer.\n\n" + CTA_SEND],
+   caption="Gotowe zdania. Wystarczy skopiować i wysłać.\n\nZapisz, żeby nie zapomnieć. Napisz w komentarzu numer tej, którą wyślesz dziś. ✉️"),
+}
+for _d in DAYS:
+    if _d["day"] in _V5:
+        for _k,_v in _V5[_d["day"]].items(): _d[_k]=_v
